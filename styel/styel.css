@@ -1,0 +1,167 @@
+
+.font-open-sans{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    max-height: 1600px;
+    border: 1px solid white;
+    background: url(/images/banner/banner1.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+.content{
+    text-align: right;
+    margin: 216px 230px;
+}
+.content h1{
+    font-size: 65px;
+    color: #151414;
+    font-weight: bold;
+    text-align: right;
+    line-height: auto;
+}
+.content p{
+    font-size: 16px;
+    color: #444343;
+    line-height:26px;
+    margin-top: 24px;
+    
+}
+button{
+    background-color: #F15B22;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    margin-top: 23px;
+}
+.sen-content{
+    display: flex;
+    gap: 87px;
+    margin: 0 auto;
+}
+.content-imge img{
+    width: 570px;
+    height: 720px;
+    margin-left: 200px;
+}
+.line{
+    margin-top: 370px;
+    width: 400px;
+    margin-right: 322px;
+    margin-top: 131px;
+}
+.line h2{
+    margin-top: 90px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #151414;
+}
+.line p{
+    font-size: 16px;
+    margin-top: 24px;
+    counter-reset: #444343;
+}
+.line ul{
+    margin-top: 16px;
+    margin-left: 30px;
+}
+.line li{
+    margin-top: 8px;
+}
+.idea{
+    display: flex;
+    justify-content: center;
+     gap: 147px;
+     margin-top: 50px;
+     text-align: center;
+    
+    
+    
+}
+.nesi h2{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 130px;
+    font-weight: bold;
+    color: #151414;
+    
+    
+}
+.button-bnner{
+    height: 300px;
+    width: 1140px;
+    margin: 0 auto;
+    background:url(/images/gradient3.png), url(/images/watch.png);
+    margin-top: 130px;
+    
+}
+.box-content{
+    padding-top: 60px;
+    padding-left: 64px;
+}
+.box-content h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    max-width: 460px;
+}
+.box-content button{
+    background-color: white;
+    color: #F15B22;
+}
+.main-contecnt{
+    display: flex;
+    margin: 0 auto;
+    max-width: 1141px;
+    color: white;
+    padding-top: 142px;
+    justify-content: space-around;
+    gap: 331px;
+}
+.fonter-content{
+    background-color: #151414;
+    margin-top: 118px;
+}
+.left-content h2{
+    font-size: 45px;
+    font-weight: bold;
+}
+.left-content p{
+    font-size: 16px;
+    max-width: 485px;
+    padding-top: 24px;
+}
+.icon{
+    max-width: 175px;
+    margin-top: 32px;
+    display: flex;
+    gap: 18px;
+    margin-bottom: 117px;
+
+}
+.icon img{
+  color: red;
+}
+.right-content h3{
+    font-size: 25px;
+    font-weight: 800;
+     padding-top: 24px;
+}
+.right-content button{
+    display: flex;
+}
+.inp{
+    padding: 21px 158px 21px 21px;
+    margin-top: 31px;
+    font-size: 18px;
+    border-radius: 4px;
+}
